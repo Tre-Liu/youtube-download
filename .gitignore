@@ -1,0 +1,4 @@
+.codex-video-download/
+outputs/
+*.pyc
+__pycache__/

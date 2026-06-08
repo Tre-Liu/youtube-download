@@ -1,0 +1,4 @@
+interface:
+  display_name: "Download Video"
+  short_description: "Download videos with yt-dlp and verify the saved media file."
+  default_prompt: "Download this video URL to the outputs folder and verify the result."
